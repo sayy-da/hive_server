@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
+  },
+  "include": ["src/**/*", "src/workspace/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
+
+
+// - logger, ESlint 
+// - role based auth
+
+// - edit employee (company)
+// - employee filter bug (pending/active)
+// - refreshing the app should not logout the user
+// - company profile
+// - admin - company table search, filter
+// - admin - not protect (JWT)
+// - profile pages (company, user - with edit)
+// - interaction points 
+// - 2d graphic bug (2 employees where present when we had only one employee in company)
+
+// Communication: satisfactory, try to stay calm when something is broken
